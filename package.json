@@ -1,0 +1,14 @@
+{
+  "name": "mcp-supabase",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.43.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.21.0"
+  }
+}
